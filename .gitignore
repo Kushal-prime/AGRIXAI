@@ -1,0 +1,10 @@
+node_modules/
+__pycache__/
+.next/
+venv/
+env/
+.env
+*.pyc
+dataset/
+temp_plant_village/
+my data sets/
